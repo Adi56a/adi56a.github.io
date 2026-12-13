@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service · LocalDoc</title>
+<meta name="description" content="Terms of Service for LocalDoc (com.deltax.localdoc), the private offline PDF and image toolkit.">
+<meta name="robots" content="index, follow">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --text: #1d2330; --muted: #5b6475;
+    --line: #e3e6ec; --accent: #1f6feb; --accent-soft: #e8f0fe; --ok: #1a7f4b; --ok-soft: #e6f4ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218; --card: #171b23; --text: #e7eaf0; --muted: #9aa3b2;
+      --line: #262c37; --accent: #6ea8ff; --accent-soft: #1a2638; --ok: #5ccf8f; --ok-soft: #15281f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+
+  header { padding: 56px 0 28px; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+  .logo {
+    width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+    background: var(--accent); color: #fff; font-weight: 700; font-size: 20px;
+  }
+  .brand-name { font-weight: 700; font-size: 18px; }
+  .brand-sub { color: var(--muted); font-size: 14px; }
+  h1 { font-size: clamp(30px, 5vw, 40px); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .chip {
+    font-size: 13px; padding: 5px 11px; border-radius: 999px;
+    background: var(--card); border: 1px solid var(--line); color: var(--muted);
+  }
+  .chip b { color: var(--text); font-weight: 600; }
+
+  .highlight {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 8px 0 28px;
+  }
+  .pill {
+    background: var(--ok-soft); border-radius: 14px; padding: 14px 16px; font-size: 14px;
+  }
+  .pill strong { display: block; color: var(--ok); font-size: 15px; margin-bottom: 2px; }
+
+  nav.toc {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; margin-bottom: 20px;
+  }
+  nav.toc p { margin: 0 0 8px; font-weight: 600; font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: 15px; }
+  nav.toc li { break-inside: avoid; padding: 2px 0; }
+  nav.toc a { text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 24px 26px; margin-bottom: 16px; scroll-margin-top: 16px;
+  }
+  h2 { font-size: 20px; margin: 0 0 12px; display: flex; align-items: baseline; gap: 10px; }
+  h2 .n {
+    flex: none; width: 28px; height: 28px; border-radius: 8px; display: inline-grid; place-items: center;
+    background: var(--accent-soft); color: var(--accent); font-size: 14px; font-weight: 700;
+  }
+  section p { margin: 0 0 10px; }
+  section p:last-child { margin-bottom: 0; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 6px 0; }
+  code {
+    font: 13.5px ui-monospace, SFMono-Regular, Consolas, monospace;
+    background: var(--bg); border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px;
+  }
+  .contact {
+    display: inline-flex; align-items: center; gap: 8px; margin-top: 6px;
+    background: var(--accent); color: #fff; text-decoration: none; padding: 11px 18px; border-radius: 10px; font-weight: 600;
+  }
+  .contact:hover { filter: brightness(1.08); }
+  footer { color: var(--muted); font-size: 14px; text-align: center; padding: 28px 0 48px; }
+
+  @media (max-width: 600px) {
+    header { padding-top: 36px; }
+    nav.toc ol { columns: 1; }
+    section { padding: 20px; }
+  }
+  @media print {
+    body { background: #fff; }
+    section, nav.toc { border: none; padding: 0 0 12px; }
+    nav.toc, .contact { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">
+    <div class="logo" aria-hidden="true">L</div>
+    <div>
+      <div class="brand-name">LocalDoc</div>
+      <div class="brand-sub">Private, offline PDF &amp; image tools</div>
+    </div>
+  </div>
+  <h1>Terms of Service</h1>
+  <p style="color:var(--muted);margin:0">The simple rules for using LocalDoc.</p>
+  <div class="meta">
+    <span class="chip">Effective <b>December 12, 2026</b></span>
+    <span class="chip">Package <b>com.deltax.localdoc</b></span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Contents">
+  <p>Contents</p>
+  <ol>
+    <li><a href="#acceptance">Acceptance of Terms</a></li>
+    <li><a href="#service">The Service</a></li>
+    <li><a href="#use">Acceptable Use</a></li>
+    <li><a href="#content">Your Files and Content</a></li>
+    <li><a href="#ads">Advertising</a></li>
+    <li><a href="#ip">Intellectual Property</a></li>
+    <li><a href="#third">Third-Party Services and Libraries</a></li>
+    <li><a href="#warranty">Disclaimer of Warranties</a></li>
+    <li><a href="#liability">Limitation of Liability</a></li>
+    <li><a href="#termination">Termination</a></li>
+    <li><a href="#changes">Changes to These Terms</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ol>
+</nav>
+
+<main>
+<section id="acceptance">
+  <h2><span class="n">1</span>Acceptance of Terms</h2>
+  <p>By downloading, installing, or using LocalDoc (the "App"), you agree to these Terms of Service. If you do not agree, please do not use the App.</p>
+</section>
+
+<section id="service">
+  <h2><span class="n">2</span>The Service</h2>
+  <p>LocalDoc is a free, ad-supported utility that lets you create, edit, and convert PDF documents and images directly on your Android device. All document processing happens on your device; the App does not upload your files to any server.</p>
+</section>
+
+<section id="use">
+  <h2><span class="n">3</span>Acceptable Use</h2>
+  <p>You agree to use LocalDoc only for lawful purposes. You must not:</p><ul><li>Use the App to process, create, or share content that is illegal, or that infringes the copyright, privacy, or other rights of others.</li><li>Copy, modify, reverse engineer, decompile, or redistribute the App, except where such restrictions are prohibited by law.</li><li>Interfere with the App's advertising, or generate fraudulent ad clicks or impressions.</li></ul>
+</section>
+
+<section id="content">
+  <h2><span class="n">4</span>Your Files and Content</h2>
+  <ul><li>You keep full ownership of every document, image, and file you process with LocalDoc.</li><li>You are solely responsible for the files you select and for having the rights to use them.</li><li>Because files are stored only on your device, you are responsible for keeping your own backups. Deleting the App or clearing its data may permanently remove files stored in the App's private storage.</li></ul>
+</section>
+
+<section id="ads">
+  <h2><span class="n">5</span>Advertising</h2>
+  <p>LocalDoc is free because it shows banner ads from Google AdMob outside of document-editing screens, only when your device is online and your consent choices allow. Ads are provided by Google and are subject to Google's own terms and policies. How ad data is handled is described in our <a href="privacy.html">Privacy Policy</a>.</p>
+</section>
+
+<section id="ip">
+  <h2><span class="n">6</span>Intellectual Property</h2>
+  <p>The App, including its design, code, name, and logo, is owned by the developer and protected by applicable intellectual property laws. These Terms grant you a personal, non-exclusive, non-transferable, revocable license to use the App on devices you own or control.</p>
+</section>
+
+<section id="third">
+  <h2><span class="n">7</span>Third-Party Services and Libraries</h2>
+  <p>LocalDoc uses Google Play services (Google AdMob and the User Messaging Platform) and open-source libraries. Your use of these components may also be subject to their own terms and licenses.</p>
+</section>
+
+<section id="warranty">
+  <h2><span class="n">8</span>Disclaimer of Warranties</h2>
+  <p>The App is provided <b>"as is"</b> and <b>"as available"</b>, without warranties of any kind, express or implied. We do not guarantee that the App will be error-free or uninterrupted, or that every output file will meet your specific requirements. Always review important documents before relying on them.</p>
+</section>
+
+<section id="liability">
+  <h2><span class="n">9</span>Limitation of Liability</h2>
+  <p>To the maximum extent permitted by law, the developer will not be liable for any indirect, incidental, special, or consequential damages, or for any loss of data, files, or profits, arising from your use of, or inability to use, the App.</p>
+</section>
+
+<section id="termination">
+  <h2><span class="n">10</span>Termination</h2>
+  <p>You may stop using LocalDoc at any time by uninstalling it. We may suspend, change, or discontinue the App, or any part of it, at any time without prior notice.</p>
+</section>
+
+<section id="changes">
+  <h2><span class="n">11</span>Changes to These Terms</h2>
+  <p>We may update these Terms from time to time. Any updates will be posted on this page with a revised Effective Date. Continuing to use the App after changes are posted means you accept the updated Terms.</p>
+</section>
+
+<section id="contact">
+  <h2><span class="n">12</span>Contact Us</h2>
+  <p>If you have questions about these Terms or LocalDoc, contact us at:</p>
+  <a class="contact" href="mailto:detlaxsoftwares@gmail.com">✉ detlaxsoftwares@gmail.com</a>
+</section>
+</main>
+
+<footer>© 2026 <a href="./">LocalDoc</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
+</div>
+</body>
+</html>
